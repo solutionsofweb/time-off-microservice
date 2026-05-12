@@ -1,17 +1,12 @@
 # Dependencies
 node_modules/
-dist/
-coverage/
 
 # Environment
 .env
 .env.local
 .env.*.local
 
-# Database
-data/
-*.db
-*.db-journal
+
 
 # Logs
 logs/
